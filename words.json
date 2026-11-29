@@ -5042,5 +5042,80 @@
   "tags": [],
   "n": 535,
   "id": "wacuibgcwod"
+ },
+ {
+  "head": "te-",
+  "input": "te-",
+  "mean": "~할 때",
+  "note": "",
+  "tags": [],
+  "n": 536,
+  "id": "wrblqkhqoiz"
+ },
+ {
+  "head": "orte-",
+  "input": "orte-",
+  "mean": "만약 (~면)",
+  "note": "",
+  "tags": [],
+  "n": 537,
+  "id": "woodktoqeor"
+ },
+ {
+  "head": "cie-",
+  "input": "cie-",
+  "mean": "왜냐하면",
+  "note": "",
+  "tags": [],
+  "n": 538,
+  "id": "wveigwawgoo"
+ },
+ {
+  "head": "ci-",
+  "input": "ci-",
+  "mean": "~에서 (장소)",
+  "note": "",
+  "tags": [],
+  "n": 539,
+  "id": "wjsvozyyxac"
+ },
+ {
+  "head": "to-",
+  "input": "to-",
+  "mean": "~와 함께",
+  "note": "",
+  "tags": [],
+  "n": 540,
+  "id": "wpmudohixrc"
+ },
+ {
+  "head": "ella-",
+  "input": "ella-",
+  "mean": "~로 (방향), ~하러 (목적)",
+  "note": "",
+  "tags": [],
+  "n": 541,
+  "id": "wysnhwofodd"
+ },
+ {
+  "head": "lat~et",
+  "input": "lat~et",
+  "mean": "남다",
+  "note": "",
+  "tags": [],
+  "n": 542,
+  "id": "wtmqnjyzbxg"
+ },
+ {
+  "head": "areta~epli",
+  "input": "@areta~epli",
+  "mean": "구원하다",
+  "note": "",
+  "tags": [
+   "비음형 화석",
+   "종결상 동사"
+  ],
+  "n": 543,
+  "id": "wnkvlopvbsa"
  }
 ]
