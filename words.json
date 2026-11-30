@@ -3576,11 +3576,11 @@
   "id": "w394"
  },
  {
-  "head": "sir^",
-  "input": "sir",
+  "head": "ser^",
+  "input": "ser",
   "mean": "관계절 표지 (명사 뒤, 관계절 앞)",
   "n": 395,
-  "note": "",
+  "note": "이전 형태 sir",
   "id": "w395"
  },
  {
