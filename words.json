@@ -5117,5 +5117,64 @@
   ],
   "n": 543,
   "id": "wnkvlopvbsa"
+ },
+ {
+  "head": "uter",
+  "input": "@uter",
+  "mean": "증발하다",
+  "note": "",
+  "tags": [
+   "비음형 화석",
+   "종결상 동사",
+   "에냥어 기원"
+  ],
+  "n": 544,
+  "id": "wpyvzg3u3lehq",
+  "pef": "ux.tɛr"
+ },
+ {
+  "head": "ia~istia",
+  "input": "ia~istia",
+  "mean": "신성하다",
+  "note": "",
+  "tags": [],
+  "n": 545,
+  "id": "wbsq5xeti0wol"
+ },
+ {
+  "head": "pe-ia~istia",
+  "input": "pe|ia~istia",
+  "mean": "(신성을) 더럽히다, 모독하다",
+  "note": "",
+  "tags": [],
+  "n": 546,
+  "id": "wlrbvd7kdn9i4"
+ },
+ {
+  "head": "ave-tarpa",
+  "input": "ave|tarpa",
+  "mean": "냉철하다, 이성적이다",
+  "note": "",
+  "tags": [],
+  "n": 547,
+  "id": "ws0iqfy2i19m3"
+ },
+ {
+  "head": "pa-esir-et",
+  "input": "pa|esir-et",
+  "mean": "관계, 상호관계",
+  "note": "",
+  "tags": [],
+  "n": 548,
+  "id": "wqajwp37c13hd"
+ },
+ {
+  "head": "ci-tas",
+  "input": "ci|tas",
+  "mean": "마침내, 결국",
+  "note": "",
+  "tags": [],
+  "n": 549,
+  "id": "w6w3xfqr29bj4"
  }
 ]
