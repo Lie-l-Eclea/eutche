@@ -6394,10 +6394,10 @@
   "con": []
  },
  {
-  "head": "il~teis",
-  "input": "il~teis",
+  "head": "#illéch",
+  "input": "#illéch",
   "mean": "길이 단위 (걸음 216개)",
-  "note": "laril~teis(걸음 216)가 ê 생성 직후 앞부분이 잘리며 il(발)로 재해석된 절단어. 입력은 재해석된 형태",
+  "note": "laril~teis(걸음 216)가 ê 생성 직후 앞부분이 약해진 상태에서, 기준 단위가 #il로 바뀐 데 맞춰 il 216으로 재해석된 형태",
   "tags": [],
   "n": 550,
   "id": "wmmptgtwjszww",
@@ -6465,6 +6465,16 @@
   "tags": [],
   "n": 556,
   "id": "wqifw80t7vx9c",
+  "con": []
+ },
+ {
+  "head": "#il",
+  "input": "#il",
+  "mean": "걸음 (길이 단위)",
+  "note": "laril의 강세가 끝으로 옮겨가 ril만 남고, il(발)로 재해석된 절단어",
+  "tags": [],
+  "n": 557,
+  "id": "wvsy54gbpp5v6",
   "con": []
  }
 ]
