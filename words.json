@@ -6412,5 +6412,29 @@
   "n": 551,
   "id": "wprwbk9gg0xev",
   "con": []
+ },
+ {
+  "head": "ipric",
+  "input": "ipric",
+  "mean": "기름",
+  "note": "",
+  "tags": [],
+  "n": 552,
+  "id": "wir1x8xz67mey",
+  "con": [
+   "C1484"
+  ]
+ },
+ {
+  "head": "cira~ipric",
+  "input": "cira~ipric",
+  "mean": "등잔",
+  "note": "",
+  "tags": [],
+  "n": 553,
+  "id": "wnjlpzb7svcvn",
+  "con": [
+   "C625"
+  ]
  }
 ]
