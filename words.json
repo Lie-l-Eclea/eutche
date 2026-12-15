@@ -6392,5 +6392,25 @@
   "n": 549,
   "id": "w6w3xfqr29bj4",
   "con": []
+ },
+ {
+  "head": "il~teis",
+  "input": "il~teis",
+  "mean": "길이 단위 (걸음 216개)",
+  "note": "laril~teis(걸음 216)가 ê 생성 직후 앞부분이 잘리며 il(발)로 재해석된 절단어. 입력은 재해석된 형태",
+  "tags": [],
+  "n": 550,
+  "id": "wmmptgtwjszww",
+  "con": []
+ },
+ {
+  "head": "laiteis",
+  "input": "laiteis",
+  "mean": "길이 단위 (걸음의 216분의 1)",
+  "note": "laril~kai-teis(216번째 걸음)가 lk→ll 동화 뒤 끝 두 음절만 남은 절단어. 입력은 결과형을 재현할 뿐 어원이 아님",
+  "tags": [],
+  "n": 551,
+  "id": "wprwbk9gg0xev",
+  "con": []
  }
 ]
