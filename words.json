@@ -6404,10 +6404,10 @@
   "con": []
  },
  {
-  "head": "laiteis",
-  "input": "laiteis",
+  "head": "#lédéch",
+  "input": "#lédéch",
   "mean": "길이 단위 (걸음의 216분의 1)",
-  "note": "laril~kai-teis(216번째 걸음)가 lk→ll 동화 뒤 끝 두 음절만 남은 절단어. 입력은 결과형을 재현할 뿐 어원이 아님",
+  "note": "laril~kai-teis(216번째 걸음)가 lk→ll 동화 뒤 끝 두 음절만 남은 절단어",
   "tags": [],
   "n": 551,
   "id": "wprwbk9gg0xev",
@@ -6455,6 +6455,16 @@
   "tags": [],
   "n": 555,
   "id": "wd7hquqrzh3wa",
+  "con": []
+ },
+ {
+  "head": "#répris",
+  "input": "#répris",
+  "mean": "시간 단위 (하루의 36분의 1)",
+  "note": "cira~ipric(등잔)이 ê 생성 직후 첫 음절이 잘린 절단어",
+  "tags": [],
+  "n": 556,
+  "id": "wqifw80t7vx9c",
   "con": []
  }
 ]
