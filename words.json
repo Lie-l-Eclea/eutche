@@ -2403,8 +2403,8 @@
   ]
  },
  {
-  "head": "etlikatai",
-  "input": "etlikatai",
+  "head": "katai~etli",
+  "input": "katai~etli",
   "mean": "새벽",
   "n": 222,
   "note": "",
@@ -4080,8 +4080,8 @@
   "con": []
  },
  {
-  "head": "apre~la",
-  "input": "apre~la",
+  "head": "la~apre",
+  "input": "la~apre",
   "mean": "역사",
   "n": 371,
   "note": "",
@@ -6342,8 +6342,8 @@
   "con": []
  },
  {
-  "head": "ia~istia",
-  "input": "ia~istia",
+  "head": "istia~ia",
+  "input": "istia~ia",
   "mean": "신성하다",
   "note": "",
   "tags": [],
@@ -6354,8 +6354,8 @@
   ]
  },
  {
-  "head": "pe-ia~istia",
-  "input": "pe|ia~istia",
+  "head": "pe-istia~ia",
+  "input": "pe|istia~ia",
   "mean": "(신성을) 더럽히다, 모독하다",
   "note": "",
   "tags": [],
