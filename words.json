@@ -2137,16 +2137,17 @@
   ]
  },
  {
-  "head": "tau",
-  "input": "tau",
+  "head": "uu",
   "mean": "뭍, 흙, 땅",
-  "n": 197,
+  "input": "uu",
   "note": "",
-  "id": "w197",
+  "tags": [],
+  "n": 197,
   "con": [
    "C626",
    "C1228"
-  ]
+  ],
+  "id": "w197"
  },
  {
   "head": "apre",
