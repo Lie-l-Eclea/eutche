@@ -2115,13 +2115,14 @@
   "id": "w194"
  },
  {
-  "head": "aistau",
-  "input": "aistau",
+  "head": "aisuu",
   "mean": "상륙",
-  "n": 195,
+  "input": "aisuu",
   "note": "",
-  "id": "w195",
-  "con": []
+  "tags": [],
+  "n": 195,
+  "con": [],
+  "id": "w195"
  },
  {
   "head": "ais",
