@@ -6317,19 +6317,19 @@
   "con": []
  },
  {
-  "head": "areta~epli",
-  "input": "@areta~epli",
+  "head": "areta~akra",
   "mean": "구원하다",
+  "input": "@areta~akra",
   "note": "",
   "tags": [
    "비음형 화석",
    "종결상 동사"
   ],
   "n": 543,
-  "id": "wnkvlopvbsa",
   "con": [
    "C2008"
-  ]
+  ],
+  "id": "wnkvlopvbsa"
  },
  {
   "head": "uter",
