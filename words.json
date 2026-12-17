@@ -3128,13 +3128,14 @@
   ]
  },
  {
-  "head": "epli",
-  "input": "epli",
-  "mean": "자유롭다, 해방되다",
-  "n": 282,
+  "head": "akra",
+  "mean": "자유, 해방",
+  "input": "akra",
   "note": "",
-  "id": "w282",
-  "con": []
+  "tags": [],
+  "n": 282,
+  "con": [],
+  "id": "w282"
  },
  {
   "head": "kapra",
