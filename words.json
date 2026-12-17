@@ -3526,13 +3526,14 @@
   "con": []
  },
  {
-  "head": "litau",
-  "input": "litau",
+  "head": "liuu",
   "mean": "대지",
-  "n": 319,
+  "input": "liuu",
   "note": "",
-  "id": "w319",
-  "con": []
+  "tags": [],
+  "n": 319,
+  "con": [],
+  "id": "w319"
  },
  {
   "head": "esir-",
