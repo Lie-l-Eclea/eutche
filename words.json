@@ -2105,13 +2105,14 @@
   "con": []
  },
  {
-  "head": "liaistau",
-  "input": "liaistau",
+  "head": "liaisuu",
   "mean": "(역사적) 에클라이아 상륙",
-  "n": 194,
+  "input": "liaisuu",
   "note": "",
-  "id": "w194",
-  "con": []
+  "tags": [],
+  "n": 194,
+  "con": [],
+  "id": "w194"
  },
  {
   "head": "aistau",
