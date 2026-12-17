@@ -2515,15 +2515,16 @@
   ]
  },
  {
-  "head": "cirpo",
-  "input": "cirpo",
+  "head": "cel",
   "mean": "누르다, 억누르다, 압제하다",
-  "n": 230,
+  "input": "cel",
   "note": "",
-  "id": "w230",
+  "tags": [],
+  "n": 230,
   "con": [
    "C1913"
-  ]
+  ],
+  "id": "w230"
  },
  {
   "head": "lovor",
